@@ -21,6 +21,8 @@ A Detail of rest api
 ### /* (Common to all api)
 
 ##### HTTP Status :
+400 - Bad Request : The request was invalid or cannot be served.
+404 – Not found : There is no URI.
 500 - Internal Server Error : An unknown error occurs while a server is running.
 
 
