@@ -24,6 +24,7 @@ A Detail of rest api
 400 - Bad Request : The request was invalid or cannot be served. <br/>
 404 – Not found : There is no URI. <br/>
 500 - Internal Server Error : An unknown error occurs while a server is running. <br/>
+...
 
 
 -----------------------------------
