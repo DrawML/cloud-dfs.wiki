@@ -26,6 +26,8 @@ A Detail of rest api
 500 - Internal Server Error : An unknown error occurs while a server is running. <br/>
 ...
 
+##### Description : 
+A token is 512 bytes.<br/>
 
 -----------------------------------
 ### /help  (GET)
