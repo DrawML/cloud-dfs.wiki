@@ -1,4 +1,9 @@
-# DrawML Cloud Distributed File System REST API
+DrawML Cloud Distributed File System REST API
+==========================================
+
+<br/>
+A Summary of rest api
+----------------------------
 
 | URI(default)                        | Method     | Description                |
 | ----------------------------------  |:----------:| -------------------------- |
@@ -7,6 +12,16 @@
 | /data                               | POST       | put a data file            |
 | /data/:token                        | GET        | get a data file            |
 | /data/:token                        | DELETE     | delete a data file         |
+
+<br/>
+A Detail of rest api
+----------------------------
+
+
+### /* (Common to all api)
+
+##### HTTP Status :
+500 - Internal Server Error : An unknown error occurs while a server is running.
 
 
 -----------------------------------
