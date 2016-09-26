@@ -18,8 +18,8 @@ x
 ##### Return value : 
 ```json
 {
-  "api_doc": "https://github.com/DrawML/cloud_dfs/wiki/Rest-API#drawml-cloud-rest-api"
-  "drawml_repo": "https://github.com/DrawML"
+  "api_doc": "https://github.com/DrawML/cloud_dfs/wiki/Rest-API#drawml-cloud-rest-api",
+  "drawml_repo": "https://github.com/DrawML",
   "who_are_we": "Stacker"
 }
 ```
