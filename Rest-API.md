@@ -58,7 +58,7 @@ x
 ```json
 {
   "name": "name of data file",
-  "data": "binary data of data file"
+  "data": "string data of data file"
 }
 ```
 
@@ -87,7 +87,7 @@ x
 ```json
 {
   "name": "name of data file",
-  "data": "binary data of data file"
+  "data": "string data of data file"
 }
 ```
 
