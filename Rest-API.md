@@ -61,7 +61,7 @@ Content-Type: 'multipart/form-data'
 
 ##### Params : 
 ```
-'data': <data> ('filename': <filename>)
+'data': <binary data> ('filename': <filename>)
 ```
 
 ##### Return value : 
