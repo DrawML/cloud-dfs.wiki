@@ -137,11 +137,6 @@ x
 
 ##### Response
 
-###### Header
-```http
-Content-Type: 'application/json'
-```
-
 ###### Body
 x
 
