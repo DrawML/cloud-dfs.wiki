@@ -35,7 +35,14 @@ A token is 512 bytes.<br/>
 ##### Params : 
 x
 
-##### Return value : 
+##### Response :
+
+###### Header
+```http
+Content-Type: 'application/json'
+```
+
+###### Body 
 ```json
 {
   "api_doc": "https://github.com/DrawML/cloud_dfs/wiki/Rest-API#drawml-cloud-rest-api",
@@ -56,7 +63,8 @@ x
 
 ##### HTTP Headers :
 ```http
-Content-Type: 'multipart/form-data'
+Content-Type: 'multipart/form-data' if data type is 'binary'
+Content-Type: 'application/json' if data type is 'text'
 ```
 
 ##### Params : 
@@ -64,7 +72,14 @@ Content-Type: 'multipart/form-data'
 'data': <binary data> ('filename': <filename>)
 ```
 
-##### Return value : 
+##### Response :
+
+###### Header
+```http
+Content-Type: 'application/json'
+```
+
+###### Body
 ```json
 {
   "token": "token to data file"
@@ -85,10 +100,25 @@ If a system storage capability can't handle the size of a data file, a server ca
 ##### Params : 
 x
 
-##### Return value : 
-Content-Type: 'application/octet-stream'
+##### Response : 
+
+###### Header
+```http
+Content-Type: 'application/octet-stream' if data type is 'binary'
+Content-Type: 'application/json' if data type is 'text'
 ```
-Binary data
+
+###### Body if data type is 'binary'
+```
+Binary Data
+```
+
+###### Body if data type is 'text'
+```json
+{
+  "name": "name of data file",
+  "data": "string data of data file"
+}
 ```
 
 ##### HTTP Status :
