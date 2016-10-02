@@ -135,7 +135,14 @@ x
 ##### Params : 
 x
 
-##### Return value : 
+##### Response
+
+###### Header
+```http
+Content-Type: 'application/json'
+```
+
+###### Body
 x
 
 ##### HTTP Status :
