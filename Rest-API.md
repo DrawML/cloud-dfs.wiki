@@ -54,12 +54,14 @@ x
 -----------------------------------
 ### /data  (POST)
 
+##### HTTP Headers :
+```http
+Content-Type: 'multipart/form-data'
+```
+
 ##### Params : 
-```json
-{
-  "name": "name of data file",
-  "data": "string data of data file"
-}
+```
+'data': <data> ('filename': <filename>)
 ```
 
 ##### Return value : 
@@ -84,11 +86,9 @@ If a system storage capability can't handle the size of a data file, a server ca
 x
 
 ##### Return value : 
-```json
-{
-  "name": "name of data file",
-  "data": "string data of data file"
-}
+Content-Type: 'application/octet-stream'
+```
+Binary data
 ```
 
 ##### HTTP Status :
