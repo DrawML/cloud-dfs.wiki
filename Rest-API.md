@@ -78,9 +78,11 @@ Content-Type: 'application/json' if data type is 'text'
 
 ##### Params if data type is 'text': 
 ```json
-'name': <the name of file>
-'data': <text data>
-'group_token': <a token for data group> // optional
+{
+  "name": "the name of file",
+  "data": "text data",
+  "group_token": "a token for data group (optional)"
+}
 ```
 
 ##### Response :
