@@ -14,7 +14,7 @@ A Summary of rest api
 | /data/:token                        | DELETE     | delete a data file         |
 | /group                              | POST       | create a data group            |
 | /group/:token                       | GET        | get a information of data group    |
-| /data/:token                        | DELETE     | remove a data group         |
+| /group/:token                        | DELETE     | remove a data group         |
 
 <br/>
 A Detail of rest api
